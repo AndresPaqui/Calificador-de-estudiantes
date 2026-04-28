@@ -8,7 +8,7 @@ public class MenuPrincipal extends JFrame {
     public MenuPrincipal () {
         //Configuracion academica
         setTitle("Sitema academico");
-        setSize(700, 600);
+        setSize(700, 300);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setLayout(new BorderLayout());
 
